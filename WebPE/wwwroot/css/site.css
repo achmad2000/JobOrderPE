@@ -1,0 +1,128 @@
+
+:root {
+    --pe-blue: #2563eb; 
+    --pe-blue-dark: #1e3a8a; 
+    --pe-blue-light: #eff6ff; 
+    --pe-border: #dbeafe;
+}
+
+.dashboard-card {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    background: #fff;
+    border: 1px solid var(--pe-border);
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+
+.dashboard-header {
+    background: var(--pe-blue);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.15rem;
+    padding: 14px 18px;
+}
+
+.dashboard-body {
+    padding: 0;
+    width: 100%;
+}
+
+.dashboard-table {
+    min-height: calc(100vh - 240px);
+    border: 1px solid var(--pe-border);
+    border-radius: 0;
+    overflow: hidden;
+    width: 100%;
+    margin-bottom: 0;
+}   
+.pe-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+    .pe-table thead th {
+        background: var(--pe-blue-dark) !important;
+        color: #fff !important;
+        padding: 10px 12px !important;
+        border-bottom: 2px solid var(--pe-blue) !important;
+        font-weight: 700 !important;
+    }
+
+    .pe-table td {
+        padding: 10px 12px !important;
+        border-bottom: 1px solid #e5e7eb !important;
+    }
+
+    .pe-table tbody tr:nth-child(even) td {
+        background: var(--pe-blue-light) !important;
+    }
+.pe-title {
+    font-size: 1.6rem; 
+    font-weight: 800; 
+    color: #fff; 
+}
+.pe-navbar {
+    background-color: #0099ff !important;
+    padding-top: 0.15rem; 
+    padding-bottom: 0.15rem;
+}
+    .pe-navbar .nav-link {
+        color: #fff !important;
+        font-weight: 500;
+    }
+        .pe-navbar .nav-link:hover {
+            color: #e0e7ff !important; 
+        }
+.section-title {
+    background-color: #2563eb;
+    color: white;
+    font-weight: bold;
+    padding: 10px 14px;
+    text-align: center;
+}
+
+/* Buang padding kiri-kanan container & kolom */
+.container-fluid {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.row.g-0 {
+    --bs-gutter-x: 0;
+}
+
+/*.p-0, .px-0 {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.border, .dashboard-card, .dashboard-table {
+    margin: 0 !important;
+    width: 100% !important;
+}*/
+body, html {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.container-fluid, .row, .col-12, .col-lg-6 {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+.active-page {
+    background-color: #CC66FF !important;
+    border-radius: 6px;
+    color: white !important;
+    padding: 4px 8px;
+}

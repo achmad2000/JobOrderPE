@@ -1,0 +1,85 @@
+﻿
+@{
+    ViewData["Title"] = "Job Order";
+}
+<div class="container-fluid px-0">
+   <div class="row g-0">
+    <div class="col-12 col-lg-6 p-0">
+        <div class="border rounded-3 shadow-sm w-100 m-0">
+            <table class="table pe-table mb-0">
+                <thead>
+                    <tr>
+                        <th style="width:56%">Nama</th>
+                        <th style="width:22%">Section</th>
+                        <th style="width:22%">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (int i = 1; i <= 11; i++)
+                    {
+                        <tr>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- KOLOM KANAN -->
+    <div class="col-12 col-lg-6 p-0">
+        <div class="border rounded-3 shadow-sm w-100 m-0">
+            <table class="table pe-table mb-0">
+                <thead>
+                    <tr>
+                        <th style="width:56%">Nama</th>
+                        <th style="width:22%">Section</th>
+                        <th style="width:22%">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (int i = 12; i <= 16; i++)
+                    {
+                        <tr>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Outside Job PE -->
+        <div class="border rounded-3 shadow-sm">
+            <div class="section-title px-5 py-2 fw-bold align-items: center">
+                Outside Job Production Engineering
+            </div>
+            <div class="overflow-hidden">
+                <table class="table pe-table mb-0 w-100">
+                    <thead>
+                        <tr>
+                            <th style="width:56%">Nama</th>
+                            <th style="width:22%">Job</th>
+                            <th style="width:22%">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @for (int i = 0; i < 4; i++)
+                        {
+                            <tr>
+                                <td>-</td>
+                                <td>-</td>
+                                <td>-</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+  </div>
+</div>
